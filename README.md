@@ -12,7 +12,7 @@ Northside Barber Co. is a fictional, editorial-style portfolio site for an indep
 
 ## Live Demo
 
-[https://northsidebarber.netlify.app/]
+[https://northside-barber-pearl.vercel.app/](https://northside-barber-pearl.vercel.app/)
 
 ## Technologies
 
@@ -69,16 +69,18 @@ The page uses nine locally generated editorial photographs. The full mapping is 
 - Lenis smooth scrolling synchronized with ScrollTrigger
 - Service list with hover behavior instead of repeated cards
 - Asymmetric About layout and internal image parallax
-- Irregular gallery with restrained image hover treatment
+- Aligned six-photo gallery with restrained hover treatment and responsive columns
 - Single responsive marquee band
 - Scroll-triggered reveals with reduced-motion support
 - Fullscreen mobile menu with staggered links
 - Accessible booking drawer with validation, Escape-to-close, focus return and demo success state
 - Mobile, tablet and desktop breakpoints
 
-## Publishing on Netlify
+## Publishing on Vercel
 
-Drag the project folder into Netlify Drop, or connect the Git repository in Netlify. Because this is a static site, the publish directory is the project root and no build command is needed. If you use a local preview server, publish the same root folder that contains `index.html`.
+The public portfolio deployment is available on Vercel. The website is static: `index.html` is in the repository root, and no build command is needed. The current Vercel deployment was uploaded manually. Automatic deployments from GitHub require linking your GitHub account to Vercel.
+
+> Fictional portfolio concept only. The booking flow never creates or submits a real appointment.
 
 ## Accessibility
 
