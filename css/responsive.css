@@ -39,15 +39,10 @@
   .image-caption { top: auto; right: 0; bottom: -48px; }
   .about-copy .display-title { margin-top: 30px; }
   .about-facts { margin-top: 76px; }
-  .work-section { padding-bottom: 140px; }
-  .work-intro { margin-bottom: 70px; }
-  .gallery-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 38px 14px; }
-  .gallery-large { grid-column: 1 / span 3; }
-  .gallery-wide { grid-column: 4 / span 3; margin-top: 22px; }
-  .gallery-small { grid-column: 1 / span 2; }
-  .gallery-tall { grid-column: 3 / span 4; margin-top: 28px; }
-  .gallery-mid { grid-column: 1 / span 3; margin-top: 46px; }
-  .gallery-detail { grid-column: 4 / span 3; margin-top: 22px; }
+  .work-section { padding-bottom: 110px; }
+  .work-intro { margin-bottom: 54px; }
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .gallery-item { aspect-ratio: 4 / 5; }
   .quote-content blockquote { margin-left: 0; }
   .quote-content cite { margin-left: 0; }
   .quote-side-label { display: none; }
@@ -94,9 +89,10 @@
   .about-lede { margin-top: 38px; font-size: 20px; }
   .about-facts { gap: 10px; margin-top: 65px; font-size: 8px; }
   .about-facts b { font-size: 7px; }
-  .gallery-grid { grid-template-columns: 1fr; gap: 24px; }
-  .gallery-large, .gallery-wide, .gallery-small, .gallery-tall, .gallery-mid, .gallery-detail { grid-column: auto; margin-top: 0; }
-  .gallery-item figcaption { right: 10px; bottom: 11px; left: 10px; font-size: 7px; }
+  .gallery-grid { grid-template-columns: 1fr; gap: 14px; }
+  .gallery-item { aspect-ratio: 5 / 4; }
+  .gallery-item figcaption { inset: auto 18px 18px; }
+  .gallery-item figcaption strong { font-size: 1.85rem; }
   .quote-content blockquote { margin-top: 60px; font-size: clamp(2.8rem, 13vw, 4.8rem); }
   .visit-details { padding-top: 62px; }
   .visit-block dl div { font-size: 9px; }
