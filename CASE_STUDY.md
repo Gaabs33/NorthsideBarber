@@ -38,7 +38,7 @@ Lenis
 - Magnetic buttons for the main calls to action.
 - Service list with hover movement, pricing and directional affordance.
 - About section with overlapping photos, facts and parallax.
-- Uneven gallery with image scaling and a restrained brightness change.
+- Aligned gallery with six consistent frames, refined captions and subtle hover feedback.
 - Constant-speed marquee that is independent from page scroll, Lenis and ScrollTrigger.
 - Testimonial presented as one large editorial quote rather than a card grid.
 - Visit section with hours and conceptual location.
@@ -53,7 +53,7 @@ The biggest technical challenge was balancing movement with usability. Mouse int
 
 Another challenge was preserving content if JavaScript or the CDNs are unavailable. The CSS keeps content visible by default, and the JavaScript only adds the hidden/reveal state once the document is ready. The form still uses native HTML validation.
 
-The gallery required careful CSS Grid placement so its asymmetry feels intentional on desktop while collapsing into predictable rows on smaller screens. No section depends on absolute positioning for its core content.
+The gallery now uses a consistent three-column desktop grid, two columns on tablets and one column on narrow screens, creating a more polished and predictable presentation. No section depends on absolute positioning for its core content.
 
 ## What I learned
 
