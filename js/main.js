@@ -113,23 +113,6 @@
     });
   }
 
-  function initGallery() {
-    if (!finePointer || !hasGsap) return;
-    document.querySelectorAll("[data-gallery-item]").forEach((item) => {
-      const image = item.querySelector("img");
-      const imageX = gsap.quickTo(image, "x", { duration: .8, ease: "power3.out" });
-      const imageY = gsap.quickTo(image, "y", { duration: .8, ease: "power3.out" });
-      item.addEventListener("mousemove", (event) => {
-        const bounds = item.getBoundingClientRect();
-        const x = event.clientX - bounds.left;
-        const y = event.clientY - bounds.top;
-        imageX((x / bounds.width - .5) * 5);
-        imageY((y / bounds.height - .5) * 5);
-      });
-      item.addEventListener("mouseleave", () => { imageX(0); imageY(0); });
-    });
-  }
-
   function initMarquee() {
     const track = document.querySelector(".marquee-track");
     const group = track?.querySelector(".marquee-group");
@@ -310,7 +293,7 @@
       submitButton.disabled = true;
       submitButton.classList.add("is-loading");
       submitButton.setAttribute("aria-busy", "true");
-      submitLabel.textContent = "Booking...";
+      submitLabel.textContent = "Previewing...";
       processingTimer = window.setTimeout(() => {
         processingTimer = null;
         showSuccess();
@@ -345,7 +328,6 @@
     initMagneticButtons();
     initScrollAnimations();
     initParallax();
-    initGallery();
     initMarquee();
     initBookingModal();
     initMobileMenu();
